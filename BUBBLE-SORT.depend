@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1653038269 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\bubble-sort\main.c
+	<stdio.h>
+	<stdlib.h>
+	"console.h"
+
+1491203320 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\bubble-sort\console.c
+	"console.h"
+	<stdarg.h>
+	<termios.h>
+	<stdio.h>
+	<unistd.h>
+	<windows.h>
+	<conio.h>
+	<time.h>
+	<stdio.h>
+
+1491203313 c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\bubble-sort\console.h
+	<windows.h>
+	<conio.h>
+
